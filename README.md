@@ -6,6 +6,16 @@
 
 ## Проекты
 
+### [StudyFlow · Подготовка к ЕГЭ по химии](https://github.com/ballerinacapuchina777/studyflow)
+
+**React · TypeScript · React Router · Vite · Vitest**
+
+В кабинете ученика можно пройти пробник из 34 заданий, разобрать ошибки и добавить сложные темы в личный план. Приложение подсказывает, когда вернуться к каждой теме для повторения.
+
+Разделы загружаются по мере открытия. Это уменьшило стартовый объем JavaScript с 476 до 336 КБ. GitHub Actions запускает 113 тестов и проверяет сборку демо и серверной версии.
+
+[**Открыть демо**](https://elana-studyflow.groovymirth4096.chatgpt.site) · [Архитектура](https://github.com/ballerinacapuchina777/studyflow/blob/main/docs/architecture.md) · [GitHub Actions](https://github.com/ballerinacapuchina777/studyflow/actions)
+
 ### [Movie Tracker](https://github.com/ballerinacapuchina777/movie-tracker)
 
 **React · TypeScript · React Router · TanStack Query**
